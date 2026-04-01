@@ -36,6 +36,7 @@ OF SUCH DAMAGE.
 */
 
 #include "gd32f3x0_gpio.h"
+#include "gd32f3x0_rcu.h"
 
 /*!
     \brief      reset GPIO port

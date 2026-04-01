@@ -37,6 +37,7 @@ OF SUCH DAMAGE.
 
 
 #include "gd32f3x0_timer.h"
+#include "gd32f3x0_rcu.h"
 
 /*!
     \brief      deinit a TIMER

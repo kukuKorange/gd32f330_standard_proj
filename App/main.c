@@ -34,7 +34,7 @@ int main(void)
     uart_init();
     
     /* initialize TIMER2 for millisecond timing */
-    timer_init();
+    app_timer_init();
     
     /* print welcome message */
     uart_put_string("\n");
@@ -51,7 +51,7 @@ int main(void)
     /* main loop */
     while(1){
         /* get current timer count in milliseconds */
-        current_time = timer_get_count();
+        current_time = app_timer_get_count();
         
         /* check if it's time to print (every print_interval milliseconds) */
         if(current_time - last_print_time >= print_interval){

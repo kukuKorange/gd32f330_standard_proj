@@ -34,6 +34,9 @@
 /* This file refers the CMSIS standard, some adjustments are made according to GigaDevice chips */
 
 #include "gd32f3x0.h"
+#include "gd32f3x0_rcu.h"
+#include "gd32f3x0_fmc.h"
+#include "gd32f3x0_misc.h"
 
 /* system frequency define */
 #define __IRC8M           (IRC8M_VALUE)            /* internal 8 MHz RC oscillator frequency */

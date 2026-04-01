@@ -12,13 +12,15 @@
 #ifndef TIMER_H
 #define TIMER_H
 
-#include "gd32f3x0.h"
 #include <stdint.h>
+#include "gd32f3x0_timer.h"
+#include "gd32f3x0_rcu.h"
+#include "gd32f3x0_misc.h"
 
 /* function declarations */
-void timer_init(void);
-void timer_enable(void);
-void timer_disable(void);
-uint32_t timer_get_count(void);
+void app_timer_init(void);
+void app_timer_start(void);
+void app_timer_stop(void);
+uint32_t app_timer_get_count(void);
 
 #endif /* TIMER_H */

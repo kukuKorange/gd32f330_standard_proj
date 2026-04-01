@@ -36,6 +36,7 @@ OF SUCH DAMAGE.
 */
 
 #include "gd32f3x0_usart.h"
+#include "gd32f3x0_rcu.h"
 
 /* USART register bit offset */
 #define CTL1_ADDR_OFFSET             ((uint32_t)24U)     /* bit offset of ADDR in USART_CTL1 */

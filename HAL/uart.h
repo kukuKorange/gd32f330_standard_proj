@@ -12,7 +12,9 @@
 #ifndef UART_H
 #define UART_H
 
-#include "gd32f3x0.h"
+#include "gd32f3x0_gpio.h"
+#include "gd32f3x0_usart.h"
+#include "gd32f3x0_rcu.h"
 
 /* function declarations */
 void uart_init(void);
