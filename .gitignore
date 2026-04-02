@@ -6,6 +6,9 @@ MDK-ARM/list/
 MDK-ARM/*.uvopt
 MDK-ARM/*.uvoptx
 MDK-ARM/*.uvguix.*
+MDK-ARM/JLinkLog.txt
+
+
 
 # 编译器临时文件
 *.o
@@ -43,3 +46,5 @@ Thumbs.db
 *.ncb
 *.vcb
 *.ico
+
+
